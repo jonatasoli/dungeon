@@ -1,0 +1,22 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dungeon_lib = { path = "../dungeon_lib" }
+axum = "0.8.4"
+env_logger = "0.11.8"
+log = "0.4.28"
+serde = { version = "1.0.227", features = ["derive"] }
+serde_json = "1.0.145"
+tokio = { version = "1.47.1", features = ["full"] }
+tower = "0.5.2"
+tower-http = { version = "0.6.6", features = ["cors"] }
+uuid = { version = "1.18.1", features = ["v4", "serde"] }
+
+[dev-dependencies]
+fake = { version = "4.4.0", features = ["derive"] }
+proptest = "1.8.0"
+rstest = "0.26.1"
+test-case = "3.3.1"

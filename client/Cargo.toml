@@ -1,0 +1,20 @@
+[package]
+name = "client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dungeon_lib = { path = "../dungeon_lib" }
+env_logger = "0.11.8"
+iced = "0.13.1"
+log = "0.4.28"
+reqwest = { version = "0.12.23", features = ["json"] }
+serde = { version = "1.0.227", features = ["derive"] }
+serde_json = "1.0.145"
+tokio = { version = "1.47.1", features = ["full"] }
+ureq = { version = "3.1.2", features = ["json"] }
+
+[dev-dependencies]
+fake = { version = "4.4.0", features = ["derive"] }
+rstest = "0.26.1"
+test-case = "3.3.1"
